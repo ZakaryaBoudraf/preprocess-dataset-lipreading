@@ -1,0 +1,11 @@
+# Requirements for preprocessing scripts
+# Basic preprocessing only needs Python standard library
+
+# Optional: For training tokenizers (if you want to retrain with cleaned data)
+sentencepiece>=0.1.99
+
+# Optional: For dataset integration
+torch>=1.9.0
+torchvision>=0.10.0
+opencv-python>=4.5.0
+pandas>=1.3.0
